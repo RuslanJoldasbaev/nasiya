@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#212121</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brand_color_first">#F8F9FA</color>
+    <color name="brand_color_second">#FFED8D</color>
+    <color name="typography_secondary">#A1A1A1</color>
+    <color name="login_back_color">#EDF2F6</color>
+    <color name="gold">#FFD700</color>
+    <color name="background_color">#F8F9FA</color>
+</resources>
